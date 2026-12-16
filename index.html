@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teesglam Homes &amp; Interiors | Luxury &amp; Modern Interior Architecture</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header>
+    <div class="container nav-inner">
+      <a href="#" class="logo">Teesglam <span>Homes &amp; Interiors</span></a>
+
+      <nav id="mainNav" class="main-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#shop">Shop</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#estimator">Estimator</a></li>
+          <li><a href="#contact">Consultation</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" id="openCartBtn" class="cart-trigger" aria-label="Open Shopping Cart">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="cart-label">Cart</span>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+
+        <a href="#contact" class="btn btn-outline nav-cta">Book Discovery</a>
+
+        <button type="button" id="menuToggleBtn" class="menu-toggle" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Architectural Interior Styling &amp; Bespoke Design</span>
+          <h1>Spaces Crafted in Quiet Luxury &amp; Modern Grace.</h1>
+          <p>Teesglam Homes &amp; Interiors transforms residences, penthouses, and boutique commercial spaces into serene architectural sanctuaries defined by warm minimalism, tactile stone, and custom millwork.</p>
+          <div class="hero-actions">
+            <a href="#shop" class="btn btn-primary">Shop Atelier Pieces</a>
+            <a href="#estimator" class="btn btn-outline">Estimate Your Space</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="arch-frame">
+            <div class="monogram">TG</div>
+            <span class="eyebrow">Est. Atelier</span>
+            <p>"True luxury is felt in proportion, natural light, and the calm stillness of a thoughtfully composed room."</p>
+            <div class="stats-row">
+              <div>
+                <span class="stat-num">85+</span>
+                <span class="stat-label">Residences</span>
+              </div>
+              <div>
+                <span class="stat-num">100%</span>
+                <span class="stat-label">Bespoke</span>
+              </div>
+              <div>
+                <span class="stat-num">12</span>
+                <span class="stat-label">Design Awards</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Our Disciplines</span>
+          <h2>End-to-End Interior Architecture &amp; Curation</h2>
+          <p>From initial spatial blueprints to the final placement of artisan ceramics, every phase is executed with precision.</p>
+        </div>
+        <div class="services-grid">
+          <div class="service-card">
+            <span class="service-num">01</span>
+            <h3>Full-Service Interior Design</h3>
+            <p>Comprehensive space planning, 3D architectural visualization, lighting schematics, bespoke cabinetry, and turnkey installation.</p>
+          </div>
+          <div class="service-card">
+            <span class="service-num">02</span>
+            <h3>Bespoke Furniture &amp; Sourcing</h3>
+            <p>Custom-commissioned upholstery, travertine dining pieces, and curated art sourcing from international and local artisans.</p>
+          </div>
+          <div class="service-card">
+            <span class="service-num">03</span>
+            <h3>Executive &amp; Hospitality Styling</h3>
+            <p>Elevated commercial interiors, boutique lounges, and executive suites engineered to project authority and warmth.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Curated Storefront / Shop -->
+    <section id="shop" class="shop-section">
+      <div class="container">
+        <div class="shop-header-row">
+          <div class="section-header">
+            <span class="eyebrow">Atelier Boutique • Ready to Order</span>
+            <h2>Curated Pieces &amp; Window Treatments</h2>
+            <p>Acquire signature drapery, bespoke blinds, and architectural accents crafted to order and delivered nationwide.</p>
+          </div>
+          <div class="shop-controls">
+            <div class="shop-search-wrap">
+              <input
+                type="search"
+                id="shopSearchInput"
+                class="shop-search-input"
+                placeholder="Search curtains, blinds, marble, console..."
+                aria-label="Search shop products"
+              />
+            </div>
+            <div class="shop-filters" role="tablist" aria-label="Filter products">
+              <button type="button" class="filter-pill active" data-filter="all">All Pieces</button>
+              <button type="button" class="filter-pill" data-filter="drapery">Drapery &amp; Blinds</button>
+              <button type="button" class="filter-pill" data-filter="furniture">Consoles &amp; Seating</button>
+              <button type="button" class="filter-pill" data-filter="lighting">Stone &amp; Lighting</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="shop-grid" id="shopGrid">
+          <!-- Product 1 -->
+          <article class="product-card" data-category="drapery" data-base-price="480000">
+            <div class="product-media">
+              <span class="product-tag">Made to Measure</span>
+              <img src="images/imageswork-2.jpg" alt="Ripple-Fold Silk Blend Curtain Panel Set" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <span class="product-cat">Drapery &amp; Blinds</span>
+              <h3>Silk-Blend Ripple-Fold Curtains</h3>
+              <p class="product-specs">Concealed Track Included • Custom Drop &amp; Shade</p>
+              <div class="product-variants">
+                <label>
+                  <span>Size / Drop</span>
+                  <select class="variant-select variant-size">
+                    <option value="1" data-label="Standard (2.7m Drop)">Standard (2.7m Drop)</option>
+                    <option value="1.2" data-label="Tall (3.2m Drop)">Tall (3.2m Drop) +20%</option>
+                    <option value="1.45" data-label="Double-Height (4.2m Drop)">Double-Height (4.2m Drop) +45%</option>
+                  </select>
+                </label>
+                <label>
+                  <span>Finish / Shade</span>
+                  <select class="variant-select variant-finish">
+                    <option value="1" data-label="Warm Ivory">Warm Ivory</option>
+                    <option value="1.08" data-label="Champagne Silk">Champagne Silk +8%</option>
+                    <option value="1.12" data-label="Alabaster Linen">Alabaster Linen +12%</option>
+                  </select>
+                </label>
+              </div>
+              <div class="product-footer">
+                <span class="product-price">₦480,000</span>
+                <button type="button" class="btn btn-primary btn-sm add-to-cart"
+                  data-id="prod-1"
+                  data-name="Silk-Blend Ripple-Fold Curtains"
+                  data-price="480000"
+                  data-img="images/imageswork-2.jpg">
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 2 -->
+          <article class="product-card" data-category="drapery" data-base-price="165000">
+            <div class="product-media">
+              <span class="product-tag">Bestseller</span>
+              <img src="images/imageswork-3.jpg" alt="Monochrome Day-Night Zebra Blinds" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <span class="product-cat">Drapery &amp; Blinds</span>
+              <h3>Monochrome Day-Night Zebra Blinds</h3>
+              <p class="product-specs">Dual-Layer Light Control • Cassette Pelmet</p>
+              <div class="product-variants">
+                <label>
+                  <span>Window Width</span>
+                  <select class="variant-select variant-size">
+                    <option value="1" data-label="120cm Width">120cm Width</option>
+                    <option value="1.35" data-label="180cm Width">180cm Width +35%</option>
+                    <option value="1.75" data-label="240cm Wide">240cm Wide +75%</option>
+                  </select>
+                </label>
+                <label>
+                  <span>Finish / Shade</span>
+                  <select class="variant-select variant-finish">
+                    <option value="1" data-label="Charcoal & Sheer">Charcoal &amp; Sheer</option>
+                    <option value="1.1" data-label="Espresso & Ivory">Espresso &amp; Ivory +10%</option>
+                  </select>
+                </label>
+              </div>
+              <div class="product-footer">
+                <span class="product-price">₦165,000</span>
+                <button type="button" class="btn btn-primary btn-sm add-to-cart"
+                  data-id="prod-2"
+                  data-name="Monochrome Day-Night Zebra Blinds"
+                  data-price="165000"
+                  data-img="images/imageswork-3.jpg">
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 3 -->
+          <article class="product-card" data-category="furniture" data-base-price="1350000">
+            <div class="product-media">
+              <span class="product-tag">Artisan Crafted</span>
+              <img src="images/imageswork-4.jpg" alt="Fluted Walnut and Travertine Floating Console" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <span class="product-cat">Consoles &amp; Seating</span>
+              <h3>Travertine &amp; Walnut Floating Console</h3>
+              <p class="product-specs">Soft-Close Drawers • Architectural Media Fit</p>
+              <div class="product-variants">
+                <label>
+                  <span>Console Length</span>
+                  <select class="variant-select variant-size">
+                    <option value="1" data-label="200cm Console">200cm Console</option>
+                    <option value="1.2" data-label="240cm Console">240cm Console +20%</option>
+                    <option value="1.4" data-label="300cm Feature Wall">300cm Feature Wall +40%</option>
+                  </select>
+                </label>
+                <label>
+                  <span>Finish</span>
+                  <select class="variant-select variant-finish">
+                    <option value="1" data-label="Walnut & Travertine">Walnut &amp; Travertine</option>
+                    <option value="1.15" data-label="Fluted Charcoal & Stone">Fluted Charcoal &amp; Stone +15%</option>
+                  </select>
+                </label>
+              </div>
+              <div class="product-footer">
+                <span class="product-price">₦1,350,000</span>
+                <button type="button" class="btn btn-primary btn-sm add-to-cart"
+                  data-id="prod-3"
+                  data-name="Travertine &amp; Walnut Floating Console"
+                  data-price="1350000"
+                  data-img="images/imageswork-4.jpg">
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 4 -->
+          <article class="product-card" data-category="furniture" data-base-price="2450000">
+            <div class="product-media">
+              <img src="images/imageswork-1.jpg" alt="Gold-Trimmed Tufted Velvet Accent Sofa" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <span class="product-cat">Consoles &amp; Seating</span>
+              <h3>Imperial Gold-Leaf Tufted Settee</h3>
+              <p class="product-specs">Hand-Carved Hardwood • Deep Tufted Cushioning</p>
+              <div class="product-variants">
+                <label>
+                  <span>Seating Scale</span>
+                  <select class="variant-select variant-size">
+                    <option value="1" data-label="2-Seater Settee">2-Seater Settee</option>
+                    <option value="1.35" data-label="3-Seater Salon Sofa">3-Seater Salon Sofa +35%</option>
+                  </select>
+                </label>
+                <label>
+                  <span>Upholstery &amp; Trim</span>
+                  <select class="variant-select variant-finish">
+                    <option value="1" data-label="Champagne Velvet / Gold Leaf">Champagne Velvet / Gold Leaf</option>
+                    <option value="1.1" data-label="Burgundy Velvet / Antique Gold">Burgundy Velvet / Antique Gold +10%</option>
+                  </select>
+                </label>
+              </div>
+              <div class="product-footer">
+                <span class="product-price">₦2,450,000</span>
+                <button type="button" class="btn btn-primary btn-sm add-to-cart"
+                  data-id="prod-4"
+                  data-name="Imperial Gold-Leaf Tufted Settee"
+                  data-price="2450000"
+                  data-img="images/imageswork-1.jpg">
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 5 -->
+          <article class="product-card" data-category="lighting" data-base-price="1890000">
+            <div class="product-media">
+              <span class="product-tag">Limited Edition</span>
+              <img src="images/imageswork-8.jpg" alt="Backlit Translucent Onyx Pillar Pair" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <span class="product-cat">Stone &amp; Lighting</span>
+              <h3>Backlit Translucent Onyx Light Panels</h3>
+              <p class="product-specs">Pair • Warm 3000K Dimmable LED Backlight</p>
+              <div class="product-variants">
+                <label>
+                  <span>Panel Height</span>
+                  <select class="variant-select variant-size">
+                    <option value="1" data-label="280cm × 60cm Pair">280cm × 60cm Pair</option>
+                    <option value="1.25" data-label="320cm × 75cm Pair">320cm × 75cm Pair +25%</option>
+                  </select>
+                </label>
+                <label>
+                  <span>Stone Tone</span>
+                  <select class="variant-select variant-finish">
+                    <option value="1" data-label="Honey Onyx Glow">Honey Onyx Glow</option>
+                    <option value="1.15" data-label="Amber & Taupe Frame">Amber &amp; Taupe Frame +15%</option>
+                  </select>
+                </label>
+              </div>
+              <div class="product-footer">
+                <span class="product-price">₦1,890,000</span>
+                <button type="button" class="btn btn-primary btn-sm add-to-cart"
+                  data-id="prod-5"
+                  data-name="Backlit Translucent Onyx Light Panels"
+                  data-price="1890000"
+                  data-img="images/imageswork-8.jpg">
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 6 -->
+          <article class="product-card" data-category="lighting" data-base-price="920000">
+            <div class="product-media">
+              <img src="images/imageswork-5.jpg" alt="Low-Profile Calacatta Marble Coffee Table Set" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <span class="product-cat">Stone &amp; Lighting</span>
+              <h3>Calacatta Nesting Cocktail Tables</h3>
+              <p class="product-specs">Set of 2 • Honed Natural Stone • Brass Base</p>
+              <div class="product-variants">
+                <label>
+                  <span>Table Footprint</span>
+                  <select class="variant-select variant-size">
+                    <option value="1" data-label="Compact Lounge Set">Compact Lounge Set</option>
+                    <option value="1.25" data-label="Grand Living Set">Grand Living Set +25%</option>
+                  </select>
+                </label>
+                <label>
+                  <span>Marble &amp; Metal</span>
+                  <select class="variant-select variant-finish">
+                    <option value="1" data-label="Calacatta White / Brass">Calacatta White / Brass</option>
+                    <option value="1.12" data-label="Smoked Emperador / Bronze">Smoked Emperador / Bronze +12%</option>
+                  </select>
+                </label>
+              </div>
+              <div class="product-footer">
+                <span class="product-price">₦920,000</span>
+                <button type="button" class="btn btn-primary btn-sm add-to-cart"
+                  data-id="prod-6"
+                  data-name="Calacatta Nesting Cocktail Tables"
+                  data-price="920000"
+                  data-img="images/imageswork-5.jpg">
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p id="shopEmptyResult" class="shop-empty-result" style="display: none;">
+          No matching pieces found. Try another keyword or clear your search filter.
+        </p>
+      </div>
+    </section>
+
+    <!-- Portfolio / Selected Works -->
+    <section id="portfolio" class="portfolio-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Curated Portfolio • Selected Works</span>
+          <h2>Signature Commissions &amp; Installations</h2>
+          <p>Explore bespoke media walls, architectural drapery, and luxury living spaces crafted by Teesglam Homes &amp; Interiors.</p>
+        </div>
+
+        <div class="portfolio-grid">
+          <article class="project-card">
+            <div class="project-media">
+              <img src="images/imageswork-1.jpg" alt="Opulent gold-trimmed tufted reception suite with custom pelmet curtains and spiral chandelier" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-meta">Bespoke Living • Classic Opulence</div>
+              <h3>The Imperial Salon</h3>
+              <p>Hand-carved gold-leaf tufted seating paired with tailored pelmet drapery, warm cove lighting, and a sculptural ring chandelier.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-media">
+              <img src="images/imageswork-2.jpg" alt="Floor-to-ceiling ripple-fold curtains with recessed LED ceiling and floor glow" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-meta">Architectural Drapery • Soft Minimalism</div>
+              <h3>The Silk Cascade Suite</h3>
+              <p>Seamless floor-to-ceiling ripple-fold curtains framed by recessed ceiling coffers and subtle ambient floor illumination over veined marble.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-media">
+              <img src="images/imageswork-3.jpg" alt="Dual charcoal and sheer striped zebra window blinds" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-meta">Window Architecture • Precision Light</div>
+              <h3>Monochrome Day-Night Blinds</h3>
+              <p>Custom-fitted charcoal and sheer zebra blinds engineered for effortless daylight diffusion, privacy, and crisp geometric symmetry.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-media">
+              <img src="images/imageswork-4.jpg" alt="Fluted charcoal and travertine media wall with backlit walnut display tower" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-meta">Feature Media Wall • Modern Warmth</div>
+              <h3>The Travertine &amp; Fluted Gallery</h3>
+              <p>Architectural concrete-travertine slabs balanced against vertical charcoal slats, a floating console, and a warm backlit walnut tower.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-media">
+              <img src="images/imageswork-5.jpg" alt="Book-matched white marble TV wall with built-in linear fireplace and low-profile coffee tables" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-meta">Living Sanctuary • Quiet Luxury</div>
+              <h3>The Calacatta Hearth Lounge</h3>
+              <p>Book-matched Calacatta marble anchored by a recessed linear fireplace, illuminated curio niches, and low-profile stone cocktail tables.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-media">
+              <img src="images/imageswork-6.jpg" alt="Warm walnut slat accent wall with backlit white marble panel and floating console" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-meta">Media Architecture • Timber &amp; Stone</div>
+              <h3>The Walnut &amp; Carrara Atrium</h3>
+              <p>Rich vertical walnut fluting paired with a halo-lit Carrara marble panel and custom shelving for a warm, gallery-grade focal point.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-media">
+              <img src="images/imageswork-7.jpg" alt="Double-height champagne taupe pinch-pleat drapes with gold finials and sheer voile" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-meta">Double-Height Styling • Grand Scale</div>
+              <h3>The Champagne Grand Atrium</h3>
+              <p>Soaring double-height taupe pinch-pleat drapery finished with brushed brass hardware, tasseled tiebacks, and gossamer white sheers.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-media">
+              <img src="images/imageswork-8.jpg" alt="Matte taupe architectural wall paneling flanked by backlit translucent onyx stone" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-meta">Luminous Stonework • Minimalist Elegance</div>
+              <h3>The Backlit Onyx Pavilion</h3>
+              <p>Sleek matte-taupe millwork flanked by glowing translucent onyx stone pillars that bathe the living space in a warm golden aura.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-media">
+              <img src="images/imageswork-9.jpg" alt="Smoked Emperador marble media wall with dark fluted panels and pendant lights" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-meta">Executive Lounge • Moody Modern</div>
+              <h3>The Emperador &amp; Obsidian Wall</h3>
+              <p>Smoked bronze-veined marble framed by deep charcoal fluting, warm glass pendant drops, and a custom glass-front floating credenza.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Cost Estimator -->
+    <section id="estimator">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Transparent Planning</span>
+          <h2>Interactive Project Cost Estimator</h2>
+          <p>Configure your space parameters below to receive an instant investment range for design and execution.</p>
+        </div>
+
+        <div class="estimator-wrapper">
+          <div>
+            <div class="control-group">
+              <label for="spaceType">Space / Room Type</label>
+              <select id="spaceType">
+                <option value="living">Living &amp; Dining Sanctuary</option>
+                <option value="bedroom">Primary Bedroom Suite</option>
+                <option value="kitchen">Bespoke Architectural Kitchen</option>
+                <option value="fullhome" selected>Full Residence / Duplex</option>
+                <option value="commercial">Boutique Commercial / Office</option>
+              </select>
+            </div>
+
+            <div class="control-group">
+              <label for="areaRange">
+                <span>Approximate Area</span>
+                <span id="areaDisplay">180 sqm (1,937 sq ft)</span>
+              </label>
+              <input type="range" id="areaRange" min="30" max="600" step="10" value="180" />
+            </div>
+
+            <div class="control-group">
+              <label>Finish &amp; Curation Tier</label>
+              <div class="tier-pills">
+                <button type="button" class="tier-btn" data-tier="1">Modern Essential</button>
+                <button type="button" class="tier-btn active" data-tier="1.45">Signature Luxury</button>
+                <button type="button" class="tier-btn" data-tier="2.1">Bespoke Atelier</button>
+              </div>
+            </div>
+
+            <div class="control-group">
+              <label for="scopeType">Service Scope</label>
+              <select id="scopeType">
+                <option value="0.35">Design Concept &amp; 3D Visualization Only</option>
+                <option value="1" selected>Turnkey Design, Furnishing &amp; Styling</option>
+                <option value="1.3">Full Architectural Remodel + Turnkey Luxury</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="estimate-summary">
+            <div>
+              <div class="currency-toggle">
+                <button type="button" class="active" data-curr="NGN">NGN (₦)</button>
+                <button type="button" data-curr="USD">USD ($)</button>
+              </div>
+              <span class="eyebrow">Estimated Investment Range</span>
+              <div class="estimate-price" id="priceOutput">₦28.5M – ₦34.2M</div>
+              <p class="estimate-note">Includes design fees, bespoke furnishings, procurement, and white-glove installation.</p>
+
+              <ul class="estimate-breakdown">
+                <li><span>Design &amp; 3D Direction (15%)</span><span id="designFee">₦4.3M</span></li>
+                <li><span>Furniture &amp; Custom Millwork (65%)</span><span id="furnishFee">₦18.5M</span></li>
+                <li><span>Art, Lighting &amp; Styling (20%)</span><span id="stylingFee">₦5.7M</span></li>
+              </ul>
+            </div>
+            <a id="whatsappQuoteBtn" href="https://wa.me/2347054698415" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-gold-border">
+              Send Quote via WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Discovery -->
+    <section id="contact" class="contact-section">
+      <div class="container contact-grid">
+        <div>
+          <span class="eyebrow">Begin Your Transformation</span>
+          <h2 class="contact-heading">Request a Private Consultation</h2>
+          <p class="contact-copy">Share your project timeline and location. Our principal designer responds within 24 business hours to schedule a private site review or virtual discovery session.</p>
+          <div class="contact-details">
+            <p><strong>Studio Atelier:</strong> Enugu, Nigeria • Available Worldwide</p>
+            <p><strong>Direct Call:</strong> <a href="tel:+2348106128970">0810 612 8970</a></p>
+            <p><strong>WhatsApp Concierge:</strong> <a href="https://wa.me/2347054698415?text=Hello%20Teesglam%20Homes%20%26%20Interiors%2C%20I%20would%20like%20to%20inquire%20about%20an%20interior%20design%20project." target="_blank" rel="noopener noreferrer">0705 469 8415</a></p>
+            <p><strong>Email Inquiries:</strong> <a href="mailto:somtochukwuokwor999@gmail.com">somtochukwuokwor999@gmail.com</a></p>
+          </div>
+        </div>
+
+        <form id="bookingForm" class="booking-form">
+          <div class="form-row">
+            <input type="text" placeholder="Your Full Name" required />
+          </div>
+          <div class="form-row">
+            <input type="email" placeholder="Email Address" required />
+          </div>
+          <div class="form-row">
+            <input type="text" placeholder="Project Location (e.g., Ikoyi, Abuja, London)" required />
+          </div>
+          <div class="form-row">
+            <textarea rows="4" placeholder="Tell us about your space, aesthetic goals, and target timeline..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send Inquiry via WhatsApp</button>
+          <p id="formFeedback" class="form-feedback">Redirecting to WhatsApp with your consultation details...</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p class="footer-brand">TEESGLAM HOMES &amp; INTERIORS</p>
+      <div class="footer-contact-links">
+        <a href="tel:+2348106128970">Call: 0810 612 8970</a>
+        <span>•</span>
+        <a href="https://wa.me/2347054698415" target="_blank" rel="noopener noreferrer">WhatsApp: 0705 469 8415</a>
+        <span>•</span>
+        <a href="mailto:somtochukwuokwor999@gmail.com">somtochukwuokwor999@gmail.com</a>
+      </div>
+      <div class="footer-profiles" aria-label="Social Media Profiles">
+        <a href="https://www.instagram.com/teesglam_homesand_interiors?cnvx=bDRzazlyZWdkNTlx" target="_blank" rel="noopener noreferrer" aria-label="Teesglam Homes &amp; Interiors on Instagram" title="Instagram">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+        </a>
+        <a href="https://tiktok.com/@teesglamhomesinteriors" target="_blank" rel="noopener noreferrer" aria-label="Teesglam Homes &amp; Interiors on TikTok" title="TikTok">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path>
+          </svg>
+        </a>
+        <a href="https://www.facebook.com/share/19M8H4pfE5/" target="_blank" rel="noopener noreferrer" aria-label="Teesglam Homes &amp; Interiors on Facebook" title="Facebook">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+          </svg>
+        </a>
+        <a href="https://wa.me/2347054698415" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" title="WhatsApp">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+          </svg>
+        </a>
+      </div>
+      <p>© 2026 Teesglam Homes &amp; Interiors. All Rights Reserved. Quiet Luxury &amp; Modern Spatial Design.</p>
+    </div>
+  </footer>
+
+  <!-- Slide-Out Shopping Cart Drawer -->
+  <div class="cart-backdrop" id="cartBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-label="Shopping Cart">
+    <div class="cart-header">
+      <div>
+        <span class="eyebrow">Atelier Bag</span>
+        <h3>Your Selection</h3>
+      </div>
+      <button type="button" class="cart-close" id="closeCartBtn" aria-label="Close Cart">&times;</button>
+    </div>
+
+    <div class="cart-items" id="cartItems">
+      <p class="cart-empty">Your selection bag is currently empty.</p>
+    </div>
+
+    <div class="cart-footer">
+      <div class="cart-subtotal-row">
+        <span>Subtotal</span>
+        <strong id="cartSubtotal">₦0</strong>
+      </div>
+      <p class="cart-shipping-note">Delivery &amp; white-glove installation calculated at checkout.</p>
+      <button type="button" class="btn btn-primary btn-full" id="proceedCheckoutBtn" disabled>
+        Proceed to Checkout
+      </button>
+    </div>
+  </aside>
+
+  <!-- Order Placement Modal (Backend-Free WhatsApp Order Submission) -->
+  <div class="checkout-modal" id="checkoutModal" aria-hidden="true">
+    <div class="checkout-dialog">
+      <div class="checkout-head">
+        <div>
+          <span class="eyebrow">Order Request</span>
+          <h3>Place Your Order</h3>
+        </div>
+        <button type="button" class="cart-close" id="closeCheckoutBtn" aria-label="Close Order Modal">&times;</button>
+      </div>
+
+      <form id="checkoutForm">
+        <div class="form-row">
+          <input type="text" id="custName" placeholder="Full Name" required />
+        </div>
+        <div class="form-row">
+          <input type="email" id="custEmail" placeholder="Email Address" required />
+        </div>
+        <div class="form-row">
+          <input type="text" id="custPhone" placeholder="Phone / WhatsApp Number" required />
+        </div>
+        <div class="form-row">
+          <select id="deliveryZone" required>
+            <option value="25000">Delivery: Enugu Metro (₦25,000)</option>
+            <option value="45000">Delivery: Lagos / Abuja Express (₦45,000)</option>
+            <option value="65000">Nationwide Freight + White-Glove Setup (₦65,000)</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <select id="paymentStructure" required>
+            <option value="1">Order Plan: Full Order Summary (100%)</option>
+            <option value="0.6">Order Plan: 60% Fabrication Deposit Breakdown</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <textarea id="custAddress" rows="2" placeholder="Full Street Delivery Address" required></textarea>
+        </div>
+        <div class="form-row">
+          <textarea id="custNotes" rows="2" placeholder="Optional order notes (preferred delivery date, measurements, etc.)"></textarea>
+        </div>
+
+        <div class="checkout-totals">
+          <div><span>Items Subtotal</span><span id="modalSubtotal">₦0</span></div>
+          <div><span>Delivery</span><span id="modalDelivery">₦25,000</span></div>
+          <div class="total-line"><strong>Estimated Total</strong><strong id="modalGrandTotal">₦0</strong></div>
+        </div>
+
+        <button type="submit" id="payNowBtn" class="btn btn-primary btn-full">Place Order via WhatsApp</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Floating WhatsApp Concierge Button -->
+  <a href="https://wa.me/2347054698415?text=Hello%20Teesglam%20Homes%20%26%20Interiors%2C%20I%20would%20like%20to%20book%20a%20consultation." class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat with Teesglam Homes &amp; Interiors on WhatsApp">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+    </svg>
+    <span>WhatsApp Concierge</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
